@@ -43,7 +43,7 @@
 
 ---
 
-### Phase 2: Python (Pandas) Data Wrangling Sprint 🐼
+### Phase 2: Python (Pandas) Data Wrangling Sprint (30/30 Completed 🏆)
 
 | Problem / Module | Platform / Focus | Concepts Covered | Notebook Link | Status |
 |:---|:---:|:---|:---|:---:|
@@ -52,9 +52,10 @@
 | **11-14 Cleaning & Missing Data** | Cheat Sheet Part 3 | `isnull()`, `notnull()`, `dropna()`, `fillna()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
 | **15-20 Aggregation & Merging** | Cheat Sheet Part 4 | `groupby()`, `agg()`, `sort_values()`, `value_counts()`, `merge()` (all types), `join()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
 | **21-25 Combining & Reshaping** | Cheat Sheet Part 5 | `pd.concat()`, `apply()`, `map()`, `pivot_table()`, `pd.crosstab()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
+| **26-30 Polish, Casting & Export** | Cheat Sheet Part 6 | `unique()`, `nunique()`, `astype()`, `to_datetime()`, `to_csv()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
 
 ---
 
 ### 🎯 Next Milestones
-- **Active Now:** Final 5 Pandas Functions: `26 nunique()`, `27 unique()`, `28 astype()`, `29 to_datetime()`, `30 to_csv()` (30/30 Pandas Complete 🏆)
-- **Next:** Hard Tasks 1–4 (Outliers, Welch's t-test, Peeking simulation, Simpson's Paradox)
+- **Next Up:** Phase 1 Statistics Hard Tasks: **Tasks 1–4** in `03_hard_tasks/` (Outliers IQR/Z-score, Welch's t-test, Peeking simulation, Simpson's Paradox)
+- **Power BI DAX Column:** 30 DAX Functions & Dashboard Engineering
