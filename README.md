@@ -51,9 +51,10 @@
 | **06-10 Metadata & Exploration** | Cheat Sheet Part 2 | `df.describe()`, `df.shape`, `df.columns`, `df.dtypes`, `df.rename()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
 | **11-14 Cleaning & Missing Data** | Cheat Sheet Part 3 | `isnull()`, `notnull()`, `dropna()`, `fillna()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
 | **15-20 Aggregation & Merging** | Cheat Sheet Part 4 | `groupby()`, `agg()`, `sort_values()`, `value_counts()`, `merge()` (all types), `join()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
+| **21-25 Combining & Reshaping** | Cheat Sheet Part 5 | `pd.concat()`, `apply()`, `map()`, `pivot_table()`, `pd.crosstab()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
 
 ---
 
 ### 🎯 Next Milestones
-- **Active Now:** Next 5 Pandas Functions: `21 concat()`, `22 apply()`, `23 map()`, `24 pivot_table()`, `25 crosstab()`
+- **Active Now:** Final 5 Pandas Functions: `26 nunique()`, `27 unique()`, `28 astype()`, `29 to_datetime()`, `30 to_csv()` (30/30 Pandas Complete 🏆)
 - **Next:** Hard Tasks 1–4 (Outliers, Welch's t-test, Peeking simulation, Simpson's Paradox)
