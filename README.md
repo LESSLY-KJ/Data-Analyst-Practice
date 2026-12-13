@@ -6,7 +6,7 @@
 
 > **Student:** B.Sc Computer Science with Data Analytics  
 > **Target:** Semester 5 Campus Drives (August 2027)  
-> **Methodology:** Practical Code, Interactive Notebooks & Case Studies
+> **Methodology:** Daily 45-Minute Placement System (Alternating Coding + Aptitude, CS Core & Analytics)
 
 ---
 
@@ -14,13 +14,12 @@
 
 ```text
 ├── 01_sql/                 # Interactive SQL practice notebooks (.ipynb)
-├── 02_eda_in_python/       # Python Core (OOP & Logic) + Pandas Data Wrangling
+├── 02_python/              # Python Core (OOP & Logic) + Pandas Data Wrangling
 │   ├── 01_python_core/     # 5-Pillar Python Fundamentals & Campus Prep
 │   └── 02_pandas_practice/ # 30/30 Pandas Cheat Sheet
 ├── 03_hard_tasks/          # The 20 Hard Tasks from the Placement Study Plan
-├── 04_case_studies/        # Root cause diagnostics & business metric trees
-├── 05_excel/               # 30-Formula Modern Excel Mastery
-└── 06_power_bi_dax/        # 30-Function Power BI DAX Analytics
+├── 05_excel/               # 30-Formula Modern Excel Mastery (Queued: Jan 2027)
+└── 06_power_bi_dax/        # 30-Function Power BI DAX Analytics (Queued: Jan 2027)
 ```
 
 ---
@@ -51,12 +50,12 @@
 
 | Problem / Module | Platform / Focus | Concepts Covered | Notebook Link | Status |
 |:---|:---:|:---|:---|:---:|
-| **01-05 Pandas Fundamentals** | Cheat Sheet Part 1 | `pd.read_csv()`, `pd.read_excel()`, `df.head()`, `df.tail()`, `df.info()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
-| **06-10 Metadata & Exploration** | Cheat Sheet Part 2 | `df.describe()`, `df.shape`, `df.columns`, `df.dtypes`, `df.rename()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
-| **11-14 Cleaning & Missing Data** | Cheat Sheet Part 3 | `isnull()`, `notnull()`, `dropna()`, `fillna()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
-| **15-20 Aggregation & Merging** | Cheat Sheet Part 4 | `groupby()`, `agg()`, `sort_values()`, `value_counts()`, `merge()` (all types), `join()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
-| **21-25 Combining & Reshaping** | Cheat Sheet Part 5 | `pd.concat()`, `apply()`, `map()`, `pivot_table()`, `pd.crosstab()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
-| **26-30 Polish, Casting & Export** | Cheat Sheet Part 6 | `unique()`, `nunique()`, `astype()`, `to_datetime()`, `to_csv()` | [`02_eda_in_python/02_pandas_practice/practice.ipynb`](02_eda_in_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
+| **01-05 Pandas Fundamentals** | Cheat Sheet Part 1 | `pd.read_csv()`, `pd.read_excel()`, `df.head()`, `df.tail()`, `df.info()` | [`02_python/02_pandas_practice/practice.ipynb`](02_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
+| **06-10 Metadata & Exploration** | Cheat Sheet Part 2 | `df.describe()`, `df.shape`, `df.columns`, `df.dtypes`, `df.rename()` | [`02_python/02_pandas_practice/practice.ipynb`](02_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
+| **11-14 Cleaning & Missing Data** | Cheat Sheet Part 3 | `isnull()`, `notnull()`, `dropna()`, `fillna()` | [`02_python/02_pandas_practice/practice.ipynb`](02_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
+| **15-20 Aggregation & Merging** | Cheat Sheet Part 4 | `groupby()`, `agg()`, `sort_values()`, `value_counts()`, `merge()` (all types), `join()` | [`02_python/02_pandas_practice/practice.ipynb`](02_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
+| **21-25 Combining & Reshaping** | Cheat Sheet Part 5 | `pd.concat()`, `apply()`, `map()`, `pivot_table()`, `pd.crosstab()` | [`02_python/02_pandas_practice/practice.ipynb`](02_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
+| **26-30 Polish, Casting & Export** | Cheat Sheet Part 6 | `unique()`, `nunique()`, `astype()`, `to_datetime()`, `to_csv()` | [`02_python/02_pandas_practice/practice.ipynb`](02_python/02_pandas_practice/practice.ipynb) | ✅ Completed |
 
 ---
 
@@ -67,7 +66,7 @@
 | **Hard Task 1** | Outlier Detection Engine | Tukey IQR, Z-Score Normalization, Median Absolute Deviation (MAD) | [`03_hard_tasks/task_01_outlier_detection.ipynb`](03_hard_tasks/task_01_outlier_detection.ipynb) | ✅ Completed |
 | **Hard Task 2** | Welch's t-Test & CIs | Welch's t-statistic, Satterthwaite df, Two-tailed p-values, 95% CIs | [`03_hard_tasks/task_02_welchs_ttest.ipynb`](03_hard_tasks/task_02_welchs_ttest.ipynb) | ✅ Completed |
 | **Hard Task 3** | A/B Peeking Simulation | 2,000 A/A tests, cumulative Type I error inflation, Bonferroni & sequential testing | [`03_hard_tasks/task_03_peeking_simulation.ipynb`](03_hard_tasks/task_03_peeking_simulation.ipynb) | ✅ Completed |
-| **Hard Task 4** | Simpson's Paradox | Aggregation confounding vs subgroup trends in SQL & Pandas | `03_hard_tasks/task_04_simpsons_paradox.ipynb` | 📅 Queued |
+| **Hard Task 4** | Simpson's Paradox | Aggregation confounding vs subgroup trends in SQL & Pandas | `03_hard_tasks/task_04_simpsons_paradox.ipynb` | 📅 Queued (Jan 2027) |
 
 ---
 
@@ -75,8 +74,8 @@
 
 | Module | Notebook | Core Concepts Covered | Status |
 |:---|:---|:---|:---:|
-| **Pillar 1** | [`01_basics_control_flow.ipynb`](02_eda_in_python/01_python_core/01_basics_control_flow.ipynb) | Variables, memory, data types, `if-elif-else`, loops, patterns | ✅ Active |
-| **Pillar 2** | [`02_data_structures.ipynb`](02_eda_in_python/01_python_core/02_data_structures.ipynb) | Strings, Lists, Dictionaries, Sets, Tuples, slicing & comprehensions | 🚀 In Progress |
-| **Pillar 3** | [`03_functions_and_modules.ipynb`](02_eda_in_python/01_python_core/03_functions_and_modules.ipynb) | Functions, `*args`, `**kwargs`, scope, lambda, error handling | 📅 Queued |
-| **Pillar 4** | [`04_oops_for_interviews.ipynb`](02_eda_in_python/01_python_core/04_oops_for_interviews.ipynb) | Classes, `__init__`, `self`, Inheritance, Polymorphism, Encapsulation | 📅 Queued |
-| **Pillar 5** | [`05_campus_coding_patterns.ipynb`](02_eda_in_python/01_python_core/05_campus_coding_patterns.ipynb) | Top 25 campus coding patterns (Two-pointer, hashing, algorithms) | 📅 Queued |
+| **Pillar 1** | [`01_basics_control_flow.ipynb`](02_python/01_python_core/01_basics_control_flow.ipynb) | Variables, memory, data types, `if-elif-else`, loops, patterns | ✅ Completed |
+| **Pillar 2** | [`02_data_structures.ipynb`](02_python/01_python_core/02_data_structures.ipynb) | Strings, Lists, Dictionaries, Sets, Tuples, slicing & `lambda` | ✅ Active |
+| **Pillar 3** | [`03_functions_and_modules.ipynb`](02_python/01_python_core/03_functions_and_modules.ipynb) | Functions, parameters, `return`, validation & `try/except` | ✅ Active |
+| **Pillar 4** | [`04_oops_for_interviews.ipynb`](02_python/01_python_core/04_oops_for_interviews.ipynb) | Classes, `__init__`, `self`, Inheritance (all 5 types), `super()`, Polymorphism, Encapsulation | ✅ Completed |
+| **Pillar 5** | [`05_campus_coding_patterns.ipynb`](02_python/01_python_core/05_campus_coding_patterns.ipynb) | Top 25 campus coding patterns (Duplicate detection, Two-pointer, hashing, algorithms) | 🚀 In Progress |
