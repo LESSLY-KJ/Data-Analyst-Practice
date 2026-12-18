@@ -34,6 +34,7 @@
 | **LeetCode 584** | LeetCode 50 | `WHERE`, `IS NULL`, Three-valued logic | [`01_sql/sql_practice.ipynb`](01_sql/sql_practice.ipynb) | ✅ Accepted |
 | **LeetCode 595** | LeetCode 50 | `WHERE`, `OR`, Numeric Filtering | [`01_sql/sql_practice.ipynb`](01_sql/sql_practice.ipynb) | ✅ Accepted |
 | **LeetCode 1148** | LeetCode 50 | `SELECT DISTINCT`, `ORDER BY`, Aliasing | [`01_sql/sql_practice.ipynb`](01_sql/sql_practice.ipynb) | ✅ Accepted |
+| **LeetCode 577** | LeetCode 50 | `LEFT JOIN`, `IS NULL` (Bonus < 1000 or NULL) | [`01_sql/sql_practice.ipynb`](01_sql/sql_practice.ipynb) | ✅ Accepted |
 | **01-05 Core Clauses** | Cheat Sheet Part 1 | `SELECT *`, `DISTINCT`, `FROM`, `WHERE`, `GROUP BY` (10 Practice Queries) | [`01_sql/sql_practice.ipynb`](01_sql/sql_practice.ipynb) | ✅ Completed |
 | **E-Commerce Analytics** | Single-Column `GROUP BY` | `GROUP BY`, `COUNT(*)`, `SUM()`, `MIN()`, `MAX()` on `sales_orders` | [`01_sql/sql_practice.ipynb`](01_sql/sql_practice.ipynb) | ✅ Completed |
 | **06 ORDER BY & 07 HAVING** | Cheat Sheet Part 2 | `ORDER BY ASC/DESC`, `GROUP BY` + `HAVING SUM(amount) > 500` | [`01_sql/sql_practice.ipynb`](01_sql/sql_practice.ipynb) | ✅ Completed |
